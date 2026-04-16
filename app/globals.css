@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-lavender:   rgb(205, 180, 219);
+  --color-babypink:   rgb(255, 200, 221);
+  --color-brightpink: rgb(255, 175, 204);
+  --color-lightblue:  rgb(189, 224, 254);
+  --color-skyblue:    rgb(162, 210, 255);
+  /* Palette 1 — "Sun" vibrant accents */
+  --color-coral:  #F49097;
+  --color-violet: #DFB2F4;
+  --color-lemon:  #F5E960;
+  --color-snow:   #F2F5FF;
+  --color-teal:   #55D6C2;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --lavender:   rgb(205, 180, 219);
+  --babypink:   rgb(255, 200, 221);
+  --brightpink: rgb(255, 175, 204);
+  --lightblue:  rgb(189, 224, 254);
+  --skyblue:    rgb(162, 210, 255);
+  --background: rgb(205, 180, 219);
+  --accent:     rgb(255, 200, 221);
+  --cta:        rgb(255, 175, 204);
+  --success:    rgb(189, 224, 254);
+  --highlight:  rgb(162, 210, 255);
+  /* Palette 1 — "Sun" vibrant accents */
+  --coral:  #F49097;
+  --violet: #DFB2F4;
+  --lemon:  #F5E960;
+  --snow:   #F2F5FF;
+  --teal:   #55D6C2;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--background);
+  color: rgb(30, 20, 40);
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--brightpink);
+  color: rgb(30, 20, 40);
+}
